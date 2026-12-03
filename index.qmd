@@ -33,13 +33,11 @@ format: html
   padding: 10px;
   cursor: pointer;
 }
-.need-help-heading-link,
 .scroll-title-link {
   text-decoration: none;
   color: inherit;
   display: inline-block;
 }
-.need-help-heading-link .scroll-title,
 .scroll-title-link .scroll-title {
   cursor: pointer !important;
 }
@@ -54,11 +52,9 @@ format: html
 }
 .survey-results-section {
   background-color: #f4f7fb;
+  margin-top: 2rem;
   padding: 20px 20px 28px;
   color: #1a1a1a;
-}
-.survey-results-section p {
-  max-width: 768px;
 }
 .survey-results-section p a:link,
 .survey-results-section p a:visited {
@@ -390,15 +386,6 @@ In September and October 2026, 136 R users told the R Consortium how they use AI
 </p>
 <p>
 <a href="posts/rplusai-community-needs-survey/">Read the summary</a> or <a href="posts/rplusai-community-needs-survey/RplusAI-Community-Survey-Report-FINAL.pdf">download the full report (PDF)</a>.
-</p>
-</section>
-
-<section class="need-help-section" id="need-help">
-<a class="need-help-heading-link" href="https://members.r-consortium.org/">
-<h2 class="scroll-title">Need Help?</h2>
-</a>
-<p>
-If you need help such as with billing, mailing lists or otherwise then please use this service desk for support.
 </p>
 </section>
 

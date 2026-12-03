@@ -12,13 +12,15 @@ categories: ["announcements", "r+ai 2026", "ai"]
 
 In September and October 2026, the R Consortium invited the R community to describe how they use AI with R: which tools they rely on, what makes them trust the results, what stands in the way, and what they want next. 136 people responded. The largest groups were researchers (32%), data scientists (24%), and statisticians (10%), working across academia, healthcare, government, education, and pharma and biotech.
 
-The picture is broad curiosity and early-stage practice. Just over half (52%) are still experimenting on their own, and about one in five (20%) is not using AI yet. Only 15% report AI in production workflows, including a small number in validated or regulated settings.
+The full report is available as a PDF: [R+AI Community Needs Survey Report](RplusAI-Community-Survey-Report-FINAL.pdf).
+
+The overview is broad curiosity and early-stage practice. Just over half (52%) are still experimenting on their own, and about one in five (20%) is not using AI yet. Only 15% report AI in production workflows, including a small number in validated or regulated settings.
 
 ![](survey-snapshot.png){fig-alt="Infographic titled A Snapshot of AI Use in the R Community Today. 136 responses, 52 percent still experimenting individually, 51 percent with no formal process to check AI-assisted work, and 85 percent saying validation of generated code is critical or very important. Researchers, data scientists, and statisticians are the largest roles. Academia, healthcare, government, and education are the strongest sectors. Claude and ChatGPT lead cloud tools. Qwen and Llama lead open-weight models. 37 percent use local or on-premises models at least some of the time."}
 
 Claude (50%) and ChatGPT (38%) lead among cloud tools. Among open-weight models, Qwen (23%) and Llama (18%) stand out. About 37% use local or on-premises models at least some of the time.
 
-Trust is the through-line. Respondents rated validating generated code (85%), reproducible outputs (84%), and human review before accepting results (79%) as critical or very important. The biggest barriers are privacy or security concerns (42%) and the difficulty of verifying AI-generated results (35%). Just over half (51%) said their organization has no formal process yet for checking AI-assisted work.
+Trust is a critical issue. Respondents rated validating generated code (85%), reproducible outputs (84%), and human review before accepting results (79%) as critical or very important. The biggest barriers are privacy or security concerns (42%) and the difficulty of verifying AI-generated results (35%). Just over half (51%) said their organization has no formal process yet for checking AI-assisted work.
 
 People most want help with everyday R work, including debugging code (41%) and writing new R code (39%). For future events, the leading topics were AI for statistical analysis (36%), local LLMs with R (35%), and reproducibility and audit trails (32%).
 
@@ -26,4 +28,4 @@ People most want help with everyday R work, including debugging code (41%) and w
 
 Those results are already shaping what the R Consortium does next: webinars and R+AI 2026 sessions on the topics people asked for, a working group on trust, validation, and reproducibility, a living best-practices guide, guidance on local and open-weight models, production case studies, and work toward an AI-ready R ecosystem.
 
-The full report, including methodology, is available as a PDF: [R+AI Community Needs Survey Report](RplusAI-Community-Survey-Report-FINAL.pdf).
+The full report is available as a PDF: [R+AI Community Needs Survey Report](RplusAI-Community-Survey-Report-FINAL.pdf).

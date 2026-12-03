@@ -240,15 +240,6 @@ section#hero2 > p {
   }
 }
 
-.need-help-section {
-  a:link {
-    color: white;
-  }
-  a:visited {
-    color: white;
-  }
-}
-
 .preview-picture {
   max-width: 200px;
 }
