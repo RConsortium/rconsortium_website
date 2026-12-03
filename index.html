@@ -377,22 +377,32 @@ window.Quarto = {
   padding: 10px;
   cursor: pointer;
 }
-.need-help-heading-link,
 .scroll-title-link {
   text-decoration: none;
   color: inherit;
   display: inline-block;
 }
-.need-help-heading-link .scroll-title,
 .scroll-title-link .scroll-title {
   cursor: pointer !important;
 }
-#joining-r h2.scroll-title {
+#joining-r h2.scroll-title,
+#rplusai-survey h2.scroll-title {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
 }
-#joining-r > p {
+#joining-r > p,
+#rplusai-survey > p {
   margin-top: 0.4rem !important;
+}
+.survey-results-section {
+  background-color: #f4f7fb;
+  margin-top: 2rem;
+  padding: 20px 20px 28px;
+  color: #1a1a1a;
+}
+.survey-results-section p a:link,
+.survey-results-section p a:visited {
+  color: rgb(30, 81, 164);
 }
 .what-is-r-headings {
   display: flex;
@@ -720,14 +730,17 @@ Joining R Consortium
 Industry-leading organizations have joined the R Consortium to support an open source governance and foundation model to provide support to the R community, the R Foundation and groups and individuals, using, maintaining and distributing R software.
 </p>
 </section>
-<section class="need-help-section" id="need-help">
-<a class="need-help-heading-link" href="https://members.r-consortium.org/">
-<h2 class="scroll-title anchored">
-Need Help?
+<section class="survey-results-section" id="rplusai-survey">
+<a class="scroll-title-link" href="posts/rplusai-community-needs-survey/">
+<h2 class="scroll-title anchored" style="border:none;">
+R+AI Community Needs Survey
 </h2>
-</a>
+</a><p><a class="scroll-title-link" href="posts/rplusai-community-needs-survey/"></a></p>
 <p>
-If you need help such as with billing, mailing lists or otherwise then please use this service desk for support.
+In September and October 2026, 136 R users told the R Consortium how they use AI with R. Interest is high, practice is still early, and trust, validation, and reproducibility are what the community asked for next.
+</p>
+<p>
+<a href="posts/rplusai-community-needs-survey/">Read the summary</a> or <a href="posts/rplusai-community-needs-survey/RplusAI-Community-Survey-Report-FINAL.pdf">download the full report (PDF)</a>.
 </p>
 </section>
 <section id="latest-news">
@@ -803,7 +816,31 @@ var Swipes = new Swiper('.swiper-container', {
 
 <div class="quarto-listing quarto-listing-container-grid" id="listing-listing">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="cGhhcm1hJTJDc3VibWlzc2lvbnMlMkNjbGluaWNhbCUyMHJlc2VhcmNoJTJDYW5ub3VuY2VtZW50cyUyQ3dvcmtpbmclMjBncm91cHM=" data-listing-date-sort="1794859200000" data-listing-file-modified-sort="1796234166979" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="320">
+<div class="g-col-1" data-index="0" data-categories="YW5ub3VuY2VtZW50cyUyQ3IlMkJhaSUyMDIwMjYlMkNhaQ==" data-listing-date-sort="1796256000000" data-listing-file-modified-sort="1796319428223" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="462">
+<a href="./posts/rplusai-community-needs-survey/index.html" class="quarto-grid-link no-external-icon">
+<div class="quarto-grid-item card h-100 card-left">
+<p class="card-img-top">
+<img loading="lazy" src="./posts/rplusai-community-needs-survey/survey-snapshot.png" class="thumbnail-image card-img" style="height: 150px;" alt="Snapshot of the R+AI Community Needs Survey: 136 responses, with most people still experimenting and validation of generated code rated critical or very important by 85 percent">
+</p>
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+R+AI Community Needs Survey: What the R Community Told Us About Using AI with R
+</h5>
+<div class="card-text listing-description">
+<p>In September and October 2026, 136 R users told the R Consortium how they use AI with R. Interest is high, practice is still early, and trust, validation, and…</p>
+</div>
+<div class="card-attribution card-text-small justify">
+<div class="listing-author">
+R Consortium
+</div>
+<div class="listing-date">
+Dec 3, 2026
+</div>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="cGhhcm1hJTJDc3VibWlzc2lvbnMlMkNjbGluaWNhbCUyMHJlc2VhcmNoJTJDYW5ub3VuY2VtZW50cyUyQ3dvcmtpbmclMjBncm91cHM=" data-listing-date-sort="1794859200000" data-listing-file-modified-sort="1796319428011" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="320">
 <a href="./posts/nlmixr2-dual-absorption/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -827,7 +864,7 @@ Nov 16, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="aW5mcmFzdHJ1Y3R1cmUlMkNjb21tdW5pdHklMkNzb2Z0d2FyZSUyMGRldmVsb3BtZW50" data-listing-date-sort="1794787200000" data-listing-file-modified-sort="1796234167463" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1073">
+<div class="g-col-1" data-index="2" data-categories="aW5mcmFzdHJ1Y3R1cmUlMkNjb21tdW5pdHklMkNzb2Z0d2FyZSUyMGRldmVsb3BtZW50" data-listing-date-sort="1794787200000" data-listing-file-modified-sort="1796319428387" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1073">
 <a href="./posts/whats-ahead-for-r-core/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -851,7 +888,7 @@ Nov 16, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="aXNjJTJDYW5ub3VuY2VtZW50cyUyQ2luZnJhc3RydWN0dXJl" data-listing-date-sort="1793664000000" data-listing-file-modified-sort="1796234167053" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1713">
+<div class="g-col-1" data-index="3" data-categories="aXNjJTJDYW5ub3VuY2VtZW50cyUyQ2luZnJhc3RydWN0dXJl" data-listing-date-sort="1793664000000" data-listing-file-modified-sort="1796319428069" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1713">
 <a href="./posts/r-consortium-awards-second-round-of-2026-technical-grants/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -875,7 +912,7 @@ Nov 3, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="3" data-categories="aW5mcmFzdHJ1Y3R1cmUlMkNldmVudHMlMkNjb21tdW5pdHk=" data-listing-date-sort="1791936000000" data-listing-file-modified-sort="1796234166407" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1102">
+<div class="g-col-1" data-index="4" data-categories="aW5mcmFzdHJ1Y3R1cmUlMkNldmVudHMlMkNjb21tdW5pdHk=" data-listing-date-sort="1791936000000" data-listing-file-modified-sort="1796319427565" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="6" data-listing-word-count-sort="1102">
 <a href="./posts/how-do-i-contribute-to-r/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -899,7 +936,7 @@ Oct 14, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="4" data-categories="cGhhcm1hJTJDc3VibWlzc2lvbnMlMkNjbGluaWNhbCUyMHJlc2VhcmNoJTJDYW5ub3VuY2VtZW50cyUyQ3dvcmtpbmclMjBncm91cHM=" data-listing-date-sort="1791763200000" data-listing-file-modified-sort="1796234166982" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="338">
+<div class="g-col-1" data-index="5" data-categories="cGhhcm1hJTJDc3VibWlzc2lvbnMlMkNjbGluaWNhbCUyMHJlc2VhcmNoJTJDYW5ub3VuY2VtZW50cyUyQ3dvcmtpbmclMjBncm91cHM=" data-listing-date-sort="1791763200000" data-listing-file-modified-sort="1796319428014" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="338">
 <a href="./posts/nlmixr2save/index.html" class="quarto-grid-link no-external-icon">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
@@ -918,30 +955,6 @@ R Consortium
 </div>
 <div class="listing-date">
 Oct 12, 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="5" data-categories="c29mdHdhcmUlMjBkZXZlbG9wbWVudCUyQ25vcnRoJTIwYW1lcmljYSUyQ3BvbGl0aWNhbCUyMHNjaWVuY2U=" data-listing-date-sort="1791331200000" data-listing-file-modified-sort="1796234166341" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="16" data-listing-word-count-sort="3101">
-<a href="./posts/from-census-blocks-to-contiguous-maps-christopher-kenny-on-geomander/index.html" class="quarto-grid-link no-external-icon">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./posts/from-census-blocks-to-contiguous-maps-christopher-kenny-on-geomander/geomander-listing.png" class="thumbnail-image card-img" style="height: 150px;" alt="Side-by-side maps of U.S. congressional districts and much finer voting districts, with the geomander hex logo">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-From Census Blocks to Legal Contiguity: Christopher T. Kenny on geomander
-</h5>
-<div class="card-text listing-description">
-<p>Christopher T. Kenny discusses geomander, an R package that prepares messy geographic election data for redistricting research, journalism, and voting-rights work.</p>
-</div>
-<div class="card-attribution card-text-small justify">
-<div class="listing-author">
-R Consortium
-</div>
-<div class="listing-date">
-Oct 7, 2026
 </div>
 </div>
 </div>
