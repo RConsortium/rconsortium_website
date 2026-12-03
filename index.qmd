@@ -43,12 +43,26 @@ format: html
 .scroll-title-link .scroll-title {
   cursor: pointer !important;
 }
-#joining-r h2.scroll-title {
+#joining-r h2.scroll-title,
+#rplusai-survey h2.scroll-title {
   margin-top: 0 !important;
   margin-bottom: 0 !important;
 }
-#joining-r > p {
+#joining-r > p,
+#rplusai-survey > p {
   margin-top: 0.4rem !important;
+}
+.survey-results-section {
+  background-color: #f4f7fb;
+  padding: 20px 20px 28px;
+  color: #1a1a1a;
+}
+.survey-results-section p {
+  max-width: 768px;
+}
+.survey-results-section p a:link,
+.survey-results-section p a:visited {
+  color: rgb(30, 81, 164);
 }
 .what-is-r-headings {
   display: flex;
@@ -364,6 +378,19 @@ format: html
 Industry-leading organizations have joined the R Consortium to support an open source governance and foundation model to provide support to the R community, the R Foundation and groups and individuals, using, maintaining and distributing R software.
 </p>
 
+</section>
+
+<section class="survey-results-section" id="rplusai-survey">
+<a class="scroll-title-link" href="posts/rplusai-community-needs-survey/">
+<h2 class="scroll-title" style="border:none;">R+AI Community Needs Survey</h2>
+</a>
+
+<p>
+In September and October 2026, 136 R users told the R Consortium how they use AI with R. Interest is high, practice is still early, and trust, validation, and reproducibility are what the community asked for next.
+</p>
+<p>
+<a href="posts/rplusai-community-needs-survey/">Read the summary</a> or <a href="posts/rplusai-community-needs-survey/RplusAI-Community-Survey-Report-FINAL.pdf">download the full report (PDF)</a>.
+</p>
 </section>
 
 <section class="need-help-section" id="need-help">
