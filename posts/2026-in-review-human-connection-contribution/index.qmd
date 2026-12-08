@@ -1,0 +1,97 @@
+---
+title: "2026 in Review: Building the Future of R and Open Source through Human Connection & Contribution"
+unpublished: false
+url: "https://r-consortium.org/posts/2026-in-review-human-connection-contribution/"
+description: "R Consortium Executive Director Terry Christiani looks back on 2026: putting AI to work with R, investing in the people who maintain the language, and the conferences, grants, and contributor pathways that keep open source going."
+categories: ["announcements", "community", "infrastructure"]
+author: "Terry Christiani, executive director, R Consortium"
+image: "r-consortium-mosaic.png"
+image-alt: "Mosaic of 2026 highlights. Top row: R+AI, the R+AI community survey, and R/Medicine. Middle: BirdNET, the Sustaining R panel, and The Warehouse. Third row: R!sk, a placeholder reading Your Organization Here!, and technical awards. Bottom: Garrett Grolemund on health data, the FDA logo, and the nlmixr2 wordmark."
+date: "12/08/2026"
+---
+
+![](r-consortium-mosaic.png){fig-alt="Mosaic of 2026 highlights. Top row: R+AI, the R+AI community survey, and R/Medicine. Middle: BirdNET, the Sustaining R panel, and The Warehouse. Third row: R!sk, a placeholder reading Your Organization Here!, and technical awards. Bottom: Garrett Grolemund on health data, the FDA logo, and the nlmixr2 wordmark."}
+
+As we look back on 2026, I can’t help but see the impact of AI on the open source community. AI is reshaping how code gets written, but this year reminded us that R’s real strength is the people who build, maintain, and teach it. So much of what R users do serves to improve human lives and our understanding of the world, and that work depends on human expertise and judgment.
+
+Throughout the year, we at the R Consortium have worked alongside the community to help R and AI work well together, while also investing in the people, infrastructure, and relationships that make open source possible.
+
+## R and AI: Advancing Data Science Together
+
+Our second annual R+AI conference, held November 10–11, brought together researchers, developers, educators, and industry practitioners to dig into how AI is reshaping data science. It showcased the wide range of innovation happening across the R ecosystem, from machine learning and large language models to AI-assisted software development, reproducible workflows, and responsible AI.
+
+Two keynotes captured a tension our community is wrestling with. Andrew Heiss of Georgetown University in Qatar asked us to think about which kinds of human effort still matter when AI makes so much easier. His talk, [*Friction Worth Keeping: What Keeps Us Human When AI Makes Everything Easy*](https://www.youtube.com/watch?v=efwMAosu2-g&list=PLKR6DLgnaL18&index=16), looked at how working through hard problems builds the expertise, understanding, and judgment that technology can’t simply replace.
+
+Mine Çetinkaya-Rundel of Duke University and Posit came at the question from the teaching side. In [*Beyond the Prompt*](https://www.youtube.com/watch?v=UuhXXIa7Ddg&list=PLKR6DLgnaL18&index=15), she explained why learning to program and build reproducible workflows still matters, even when AI can generate code, visualizations, and reports in seconds.
+
+Taken together, these talks point to a clear priority for our community: making sure AI expands what we can do without costing us the critical thinking and statistical understanding that make data science worth doing.
+
+We debuted our [2026 R+AI Community Needs Survey](https://r-consortium.org/posts/rplusai-community-needs-survey/), asking R users how they’re adopting AI tools, where trust is a concern, and how reproducibility is holding up. It’s our first step toward an evidence-based picture of how the community is handling this shift, and what we learn will help shape future programming, working groups, and educational resources.
+
+Beyond the conference, we saw a shift this year from tinkering with AI to practical uses that play to R’s strengths in statistical computing and reproducible analysis.
+
+In July, [our blog featured Kylie Ainslie’s work on *The Warehouse*](https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/), an AI-assisted tool that helps you find R packages by describing what you need instead of guessing at package names. It’s a great example of AI making the R ecosystem easier to navigate.
+
+Our June webinar, [*Use AI to Build and Share Insights from Health Data*](https://r-consortium.org/webinars/use-ai-to-build-and-share-insights-from-health-data.html), was another great example. Garrett Grolemund showed how AI agents built into the Positron development environment can help you put together Quarto reports, dashboards, Shiny applications, and AI-powered apps using QueryChat.
+
+What stood out was the focus on reproducible, auditable workflows. AI can speed up development, while R gives you a transparent way to see how results were produced. That matters in every industry where people need to examine, validate, and reproduce the work behind the numbers.
+
+## Recognizing and Investing in the People Behind Open Source
+
+Perhaps the most important story of 2026 is the growing recognition of and investment in the people who develop, maintain, and improve R itself. That recognition got a big boost this year when five members of the R Core Team (Brian Ripley, Martin Maechler, Kurt Hornik, Peter Dalgaard, and Luke Tierney) were awarded the [2026 Rousseeuw Prize for Statistics](https://www.rousseeuwprize.org/2026/laureates) for their decades of work building and maintaining R, with half of the prize money going to the other members of the R Core Team. It’s a well-deserved celebration of the people behind the code. Major new funding is also strengthening both the technical and human sides of R’s infrastructure.
+
+[The Sovereign Tech Fund](https://r-consortium.org/posts/sovereign-tech-fund-invests-450000-in-r-foundation-to-enhance-r-sustainability-and-security/index.html) committed $450,000 to the R Foundation to improve R’s sustainability and security, including work on testing, portability, package infrastructure, and technical modernization. [The Research Software Maintenance Fund](https://r-consortium.org/posts/650K-for-R/index.html) is backing a two-year project, co-led by the University of Birmingham and members of R Core, to grow the number of people who can contribute to R’s ongoing development. Both investments reflect something true about open source: it lasts as long as we keep bringing in the next generation of contributors and maintainers.
+
+In October, the R Consortium hosted [*Sustaining R: Investing in the People, Infrastructure, and Community Behind R*](https://r-consortium.org/posts/whats-ahead-for-r-core/), with R Core members Simon Urbanek, Heather Turner, and Kurt Hornik. They talked about what it takes to maintain a mature programming language while making it easier for new contributors to join in, and they touched on the growing role of AI-assisted contributions too.
+
+## Creating Pathways from R User to R Contributor
+
+Contributing to open source can feel intimidating. You might use R every day and still have little experience with version control, submitting patches, or joining software development discussions. Programs like [rOpenSci](https://ropensci.org/)’s [champions program](https://ropensci.org/champions/), the R Project’s [R Dev Days](https://contributor.r-project.org/events/r-dev-days/), [contributor office hours](https://contributor.r-project.org/events/office-hours/), development sprints, and [the R Dev Guide](https://contributor.r-project.org/rdevguide/) are helping lower those barriers.
+
+This year, a three-day development sprint at the University of Birmingham brought together about 30 people in person, plus additional online contributors, to work on everything from statistical functions and package installation to documentation, translations, accessibility, and infrastructure. Next year’s R Project Sprint takes place Tuesday, April 13 through Thursday, April 15, 2027, in Boston, MA.
+
+Contributing to R takes many forms, from code and documentation to testing, translation, teaching, and mentoring. Our challenge is to make these opportunities easy to see and easy to join, so more R users become contributors.
+
+## Bringing People Together Across the Global R Community
+
+In a year full of AI conversations, it’s been encouraging to see how strong in-person and virtual community engagement remains.
+
+The R Consortium hosted three conferences in 2026:
+
+**R!sk**, held February 18–19, gave practitioners in financial risk, quantitative modeling, and analytics a place to connect. Next year’s conference is March 30-31, 2027.
+
+**R/Medicine**, held May 5–8, once again brought together researchers and practitioners using R in healthcare, clinical research, and biomedical data science. Join us May 3-7, 2027.
+
+**R+AI**, held November 10–11, gave us a dedicated space to explore how AI and R can advance data science together.
+
+We also supported community-led gatherings around the world.
+
+The 2026 useR! conference in Warsaw, along with events like the Ghana R Conference, Cascadia R Conference, Rencontres R, EuroBioC, and LatinR, demonstrated how broad and diverse the global R community is. Several of these events also hosted R Dev Days, tying conference participation directly to opportunities to contribute to the language.
+
+Gatherings like these are part of the infrastructure of open source. They’re where people swap ideas, find collaborators, pick up new skills, and build the trust that long-term technical collaboration relies on. As AI tools grow more capable, these human connections will only become more valuable.
+
+## Supporting Innovation Across the R Ecosystem
+
+The R Consortium’s Infrastructure Steering Committee kept investing in technical innovation this year. Our two rounds of technical grants supported 13 projects ([round one](https://r-consortium.org/posts/r-consortium-awards-first-round-of-2026-technical-grants/) & [round two](https://r-consortium.org/posts/r-consortium-awards-second-round-of-2026-technical-grants/)), giving developers resources to strengthen R’s capabilities and infrastructure.
+
+The [nlmixr2](https://nlmixr2.org/) Working Group kept expanding open source pharmacometrics modeling, including the release of nlmixr2 7.0 and new tools for complex modeling workflows.
+
+The [R Submissions](https://r-consortium.org/posts/making-r-submissions-reviewable-for-fda/) Working Group kept pushing reproducible regulatory submissions forward, sharing lessons from FDA feedback on WebAssembly and container-based approaches.
+
+Our blog also shared advances across a wide range of application areas. Community contributors introduced tools like [{aggreCAT}](https://r-consortium.org/posts/introducing-aggrecat-mathematical-aggregation-expert-judgements/index.html), which supports mathematical aggregation of expert judgments, and [{planr}](https://r-consortium.org/posts/supply-chain-planning-with-r-an-interview-with-nicolas-nguyen-developer-of-the-planr-r-package/index.html), which brings supply-chain planning into reproducible R workflows.
+
+## Looking Ahead: Strengthening the Human Infrastructure of R
+
+As we head into 2027, one of the R Consortium’s biggest opportunities is helping more people go from using R to helping shape its future. That means supporting mentorship, creating accessible learning opportunities, and helping people find projects where their skills make a difference, while continuing to invest in R’s technical foundations and helping the community adopt AI tools thoughtfully.
+
+We’ll share results from the R+AI Community Needs Survey in an upcoming post, and we plan to build on them by bringing practitioners together to explore emerging technologies, work out good practices, and share what’s working.
+
+On behalf of the R Consortium, thank you to our members, working groups, grant recipients, conference organizers, speakers, educators, maintainers, and contributors for everything you’ve done this year. Your work strengthens the open source foundation that so much innovation depends on.
+
+The future of R will be shaped by powerful new technologies, but its success will keep depending on the people who build, maintain, teach, and improve it together.
+
+## Help Us Keep R Thriving
+
+If this year’s story resonates with you, I hope you’ll consider supporting the R Consortium. If your organization relies on R, membership is a direct way to help sustain it, and to keep investing in the community, the projects, and the people behind R. [Learn more and join the R Consortium](https://r-consortium.org/about/join), and be part of what comes next!
+
+Thank you for being part of this community.
