@@ -2,6 +2,7 @@
   {
     "listing": "/blog/index.html",
     "items": [
+      "/posts/2026-in-review-human-connection-contribution/index.html",
       "/posts/rplusai-community-needs-survey/index.html",
       "/posts/nlmixr2-dual-absorption/index.html",
       "/posts/whats-ahead-for-r-core/index.html",
@@ -245,6 +246,14 @@
     ]
   },
   {
+    "listing": "/newsletters/newsletters.html",
+    "items": [
+      "/newsletters/R-Consortium-Q3-2024-Newsletter.html",
+      "/newsletters/R-Consortium-Q2-2024-Newsletter.html",
+      "/newsletters/R-Consortium-Q3-2023-Newsletter.html"
+    ]
+  },
+  {
     "listing": "/webinars/webinars-auto-not-being-used.html",
     "items": [
       "/webinars/AdoptionOfRInJapansPharma.html",
@@ -279,16 +288,9 @@
     ]
   },
   {
-    "listing": "/newsletters/newsletters.html",
-    "items": [
-      "/newsletters/R-Consortium-Q3-2024-Newsletter.html",
-      "/newsletters/R-Consortium-Q2-2024-Newsletter.html",
-      "/newsletters/R-Consortium-Q3-2023-Newsletter.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
+      "/posts/2026-in-review-human-connection-contribution/index.html",
       "/posts/rplusai-community-needs-survey/index.html",
       "/posts/nlmixr2-dual-absorption/index.html",
       "/posts/whats-ahead-for-r-core/index.html",
