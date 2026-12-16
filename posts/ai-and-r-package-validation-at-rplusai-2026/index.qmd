@@ -1,0 +1,77 @@
+---
+title: "AI and R package validation at R+AI 2026"
+unpublished: false
+url: "https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/"
+description: "At R+AI 2026, the R Validation Hub asked where AI can help with package validation, what new risks it brings, and what a small pilot would look like."
+categories: ["working groups", "r+ai 2026", "ai", "pharma"]
+author: "Ileana Saenz, R Validation Hub Working Group"
+image: "where-does-ai-fit.jpg"
+image-alt: "R+AI 2026 workshop card for Where Does AI Fit in R Package Risk-Based Assessment, with photos of Ileana Saenz and Doug Kelkhoff"
+date: "12/16/2026"
+---
+
+{{< video https://youtu.be/uK28TJjhQHo?si=1hnGV1Mg_77GaxnA >}}
+
+In R package validation, a lot of the work still comes down to expert judgment: reading maintenance history, weighing tests against how a package will be used, deciding what counts as enough evidence. The R Validation Hub's risk-based framework gives that judgment a structure. It still takes time and expertise to apply well.
+
+AI tools are now good enough that people are already trying them on parts of this work, often informally. So at R+AI 2026, the R Validation Hub ran a one-hour workshop, [Where Does AI Fit in R Package Risk-Based Assessment?](https://rconsortium.github.io/RplusAI_website/workshops.html#where-does-ai-fit), to kick-start a community conversation on AI in package validation. We framed it around three questions: where can AI realistically help within the framework, what new risks does it introduce, and what would a minimal, practical pilot look like?
+
+In this post, I walk through the live polls, the whiteboard results and the themes that kept coming up.
+
+## Who was in the room
+
+About 20 people joined. Most were R developers, statisticians and pharmacometricians working in pharma, several of whom validate R packages as part of their day job. We also had people from academia, public sector data science and the R Consortium, which brought in perspectives from outside regulated work.
+
+The roles and backgrounds of the participants shapes what you'll read below. It was a small, self-selected group, and people who sign up for an AI session are likely more open to AI than the wider validation community. Most were hands-on developers, so the board leans toward the reviewer's view of the work. We had no one from regulatory affairs or QA. Treat these results as a starting point for discussion, not a community consensus.
+
+We opened with three live polls, then moved to a shared whiteboard: participants added ideas as sticky notes under each discussion question, then voted with dots on the ones that mattered most.
+
+### Warming up with live polls
+
+Before moving to the board, we ran three quick polls as an icebreaker. With a small, self-selected group, the results aren't statistically representative, but they give a quick read on where people stood coming in.
+
+1. Are you using AI in package assessment? Most people said not yet. A few are piloting it, a few already use it in production, and a small number said it isn't allowed in their organization.
+2. How much would you trust an AI-drafted risk summary? Most said only as a first draft, and no one would trust it fully.
+3. What's the biggest blocker to adopting AI for validation? Validating the AI itself, by a wide margin. Regulatory acceptance, team or company buy-in, and tooling and data access all got some votes.
+
+In short, people are curious about AI, but they want proof before they trust it. With that as a starting point, we moved to the whiteboard to dig into the three discussion questions.
+
+## Where AI can help
+
+The first question we asked the group was where AI could realistically help within the existing framework. Participants added their ideas to the board, then voted on the ones they thought mattered most.
+
+Code review was the clear favourite. It drew the most votes by a wide margin, followed by two closely related tasks: identifying concerning coding practices and spotting design pitfalls. Flagging changes across package versions also got strong support.
+
+What's interesting is what got little attention. Reviewing maintenance signals at scale, lifecycle review and drafting remediation tests were all on the board, but few people voted for them.
+
+The pattern is consistent: people see AI as an assistant to the reviewer. It points at things worth a closer look, and a human decides what they mean. Nobody put forward AI as something that produces validation evidence on its own.
+
+## New risks: who validates the validator?
+
+Next, we asked what new risks AI-assisted evaluation would introduce, and voted the same way.
+
+The two top-voted risks were really the same concern from two angles: if AI becomes part of the review, how do we validate that step, and where does human judgment have to stay in the loop? Close behind was uncertainty about how regulators and governments will treat AI use.
+
+Other notes on the board covered two themes. One was AI-generated code itself: how to treat packages or contributions written by agents, and how complex their tests need to be. The other was context. AI-assisted evaluation can miss the depth of context a human reviewer brings, and AI can produce documentation in volumes no one can realistically read.
+
+Trust and accountability came up more often than technical failure modes. The question wasn't so much whether AI can find issues, but how anyone would know it found the right ones.
+
+## What a minimal pilot could look like
+
+We ran short on time for the third question, but the ideas that came up fit together well.
+
+Start with one workstream. Given the first discussion, code review is the natural candidate. Then benchmark it: compare AI-assisted reviews side by side with human reviews of packages that are already validated. One comment put the success criterion simply: "We don't see a difference in code validation from human-generated and agent-generated code. Review worked!"
+
+Two conditions came up before anything scales: functional tests that have to pass, and a clear framework for where humans lead and where they check. A pilot like this would also start to answer the risk questions above.
+
+Benchmarking matters beyond the pilot, too. Across the polls and the discussion we kept coming back to the same gap: there's no agreed reference to measure AI against. A shared benchmark built on the evidence behind past human reviews could fill that gap.
+
+## What's next
+
+The biggest open question is the one no one could answer in the room: what evidence would regulatory agencies accept? Most participants were practitioners, and we didn't have regulatory or QA voices with us. That's the gap we most want to close.
+
+Most people in the room aren't using AI in package assessment yet. That makes this a good time to agree on shared benchmarks and pilot designs, before each organization builds its own.
+
+The workshop notes are the starting point for a community whitepaper from the R Validation Hub. If you want to contribute, whether you work in validation, regulatory affairs developing R packages or AI tooling, join the conversation in the R Val Hub Slack channel #wg-r-validation-hub-repo: Email director\[at\]r-consortium.org to request an invite. You can also follow the Hub's work at [pharmar.org](https://pharmar.org).
+
+Thanks to everyone who joined and added to the board, and to the R Consortium for hosting R+AI.
