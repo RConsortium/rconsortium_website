@@ -97,13 +97,4 @@ Recently, I created a dashboard in [Shiny](https://shiny.posit.co/) that refresh
 
 Recently, I worked on creating a custom template in [Quarto](https://quarto.org/) for the upcoming [R Medicine Conference](https://www.r-consortium.org/events/2024/04/05/r-medicine-coming-june-10-14-2024) website. The [website](https://rconsortium.github.io/RMedicine_website/) is built entirely on Quarto, a new tool similar to R Markdown. My work specifically involved designing the events page to display previous events and provide links to the event page and YouTube playlist. It’s exciting to learn and work with new tools like Quarto.
 
-
-
-
-## **How do I Join?**
-
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-
-[Learn more](../../all-projects/rugsprogram.qmd)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

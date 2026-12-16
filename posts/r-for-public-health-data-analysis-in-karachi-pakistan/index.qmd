@@ -59,6 +59,4 @@ I will be conducting one of these trainings in February. This training will be t
 
 As my commitment to advancing the use of R in data analysis and data science grows, I express gratitude to the R Consortium for their support on this transformative journey. Envisioning a significant impact on Pakistan, I am dedicated to constructing a vibrant open source community. The fruits of my efforts will manifest as I realize my vision: fostering open source data analytics and collaboration throughout Pakistan.
 
-## How do I Join?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 65,000 members in 35 countries. [We would like to include you!](https://r-consortium.org/all-projects/rugsprogram.html) Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

@@ -61,8 +61,4 @@ It makes logical sense to position R this way, especially since there is often a
 
 I see the future of R not only in academic analysis but as a robust backend tool, especially for specific algorithms and statistical procedures that are mature and peer-reviewed. By wrapping R in services that are easy to use from other environments, we make its strengths more accessible to a broader audience without requiring a steep learning curve for engineers or product teams.
 
-##  How do I Build an R User Group? 
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.htm](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

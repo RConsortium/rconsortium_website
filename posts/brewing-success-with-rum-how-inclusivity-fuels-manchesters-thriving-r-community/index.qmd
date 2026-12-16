@@ -71,8 +71,4 @@ The second reason for the shift towards R is that it’s free from licensing res
 
 **Sian:** R remains relatively niche and widely recognized in bioinformatics, clinical trials, fintech, and marketing. However, [Hadley Wickham](https://www.linkedin.com/in/hadleywickham/) and others' contributions - through the [tidyverse](https://www.tidyverse.org/) and packages like [dplyr,](https://dplyr.tidyverse.org/) [ggplot2](https://ggplot2.tidyverse.org/), and [roxygen2](https://roxygen2.r-lib.org/) - have significantly broadened R's appeal and impact in recent years. From an anecdotal perspective, about a decade ago, it was rare to see job postings requiring R skills. Today, although R may not have the same reach as languages like Python, job searches for R roles now yield far more opportunities than before.
 
-## How do I Join?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 75,492 members in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-<https://r-consortium.org/all-projects/rugsprogram.html>
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

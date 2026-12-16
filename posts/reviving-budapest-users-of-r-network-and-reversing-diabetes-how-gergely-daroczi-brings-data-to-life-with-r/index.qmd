@@ -61,8 +61,4 @@ After four months, I shared an update along with my lab results, which indicated
 
 Overall, this experience was like a data analysis project, aimed at maximizing my health outcomes. I found R to be an invaluable tool for consolidating these data points, enabling me to track and improve my health.
 
-## How do I Build an R User Group? 
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 82,000 members in almost 100 user groups in 41 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

@@ -57,10 +57,6 @@ I am an open source development advocate, believing in the transformative power 
 ![](images/safetygraphics-r-project.png){fig-alt="Screenshot from the {safetyGraphics} package, provides easy-to-use Shiny interface for creating shareable safety graphics for any clinical study"}
 _{safetyGraphics} supports multiple chart types including web-based interactive graphics using {htmlwidgets}_
 
-We are preparing to share three new interactive visualizations we developed in 2023 during the upcoming [ASA-DIA Safety Working Group Quarterly Scientific Webinar – Q1 2024 on January 30 (11:00 – 12:30 EST)](https://www.linkedin.com/posts/wei-michelle-zhang-47119356_quarterly-scientific-webinar-q1-2024-activity-7150818020167221249-6Ahv?utm_source=share&utm_medium=member_desktop). Participating in the ISG Task Force has been an invaluable experience that allowed me to learn from talented data scientists and expand my professional network. 
+We are preparing to share three new interactive visualizations we developed in 2023 during the upcoming [ASA-DIA Safety Working Group Quarterly Scientific Webinar – Q1 2024 on January 30 (11:00 – 12:30 EST)](https://www.linkedin.com/posts/wei-michelle-zhang-47119356_quarterly-scientific-webinar-q1-2024-activity-7150818020167221249-6Ahv?utm_source=share&utm_medium=member_desktop). Participating in the ISG Task Force has been an invaluable experience that allowed me to learn from talented data scientists and expand my professional network.
 
-## How do I Join?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 65,000 members in 35 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](../../all-projects/rugsprogram.qmd)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

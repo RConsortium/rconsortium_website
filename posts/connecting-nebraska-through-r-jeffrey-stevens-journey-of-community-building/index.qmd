@@ -112,8 +112,4 @@ I recently had the chance to work with Shiny for the first time. I developed my 
 
 I haven't publicized the app yet because I want to get feedback from my colleagues in the Many Dogs Project before making it fully available. It's been a fun experience. Initially, I hadn't worked much with Shiny because it seemed different from R, and I was unsure if I could manage it. However, I attended a workshop on Shiny designed for data science mentors, and I decided to use it to build the Many Dogs Project app as my project for that workshop.
 
-##  How do I Build an R User Group? 
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

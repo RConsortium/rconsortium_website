@@ -56,8 +56,4 @@ We had many other participants visit the booth, and a key takeaway for me was in
 
 Overall, I am happy to see the good health of the data profession scene in Cleveland. Meeting other group organizers has already expanded my network; I attended a Data Days workshop event soon thereafter and had the pleasure of meeting [Dro Sohrabian](https://www.linkedin.com/in/drosohrabian/) and [Samuel Martinez](https://www.linkedin.com/in/samuel-martinez-975b37191/) with the City of Cleveland, demonstrating their [Open Data Portal](https://data.clevelandohio.gov/). Further meshing with technical meetup leaders will open a lot more doors for connectivity and inspire interesting sessions in the future; I plan to introduce our members to the City’s data portal in our next guided walkthrough session.
 
-## How do I Build an R User Group?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html) 
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

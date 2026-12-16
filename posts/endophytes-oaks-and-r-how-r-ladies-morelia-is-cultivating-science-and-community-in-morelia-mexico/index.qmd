@@ -97,14 +97,6 @@ and [vegan](https://cran.r-project.org/web/packages/vegan/index.html).
 However, given the complexity of metagenomic data, other programming languages like Python and [Bash](https://www.gnu.org/software/bash/) 
 are becoming indispensable. In the near future, the use of interdisciplinary workflows that combine R, Python and Bash will continue to 
 grow, along with the development of more integrated tools to manage large datasets. Additionally, we can expect an increased use of 
-artificial intelligence and machine learning to analyze these data. 
+artificial intelligence and machine learning to analyze these data.
 
-
-## How do I Join?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, 
-and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. 
-We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount 
-of money available to distribute.
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html) 
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

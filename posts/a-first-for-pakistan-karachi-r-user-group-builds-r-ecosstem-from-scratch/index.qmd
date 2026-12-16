@@ -52,8 +52,4 @@ We recently hosted an engaging talk on our Meetup group by [Dr. Zahid Asghar](ht
 
 At [Stat Devs](https://www.statdevs.com/), one of our recent consulting projects involved developing a long-term demand forecasting model for [Fauji Fertiliser Company (FFC)](https://ffc.com.pk/), using the R programming language. The goal was to project Urea sales demand for the next 15 years based on 29 years of historical data. We used multiple time series regression models in R, incorporating economic indicators like Gross Domestic Product (GDP) and external variables such as Cropped Acreage and Water Availability. R proved particularly effective due to its strong statistical modelling capabilities and advanced visualisation tools like [ggplot2](https://ggplot2.tidyverse.org/), which helped us uncover meaningful patterns and clearly communicate insights. The resulting forecasts supported FFC’s capacity planning and strategic decision-making, demonstrating the real-world value of R in industrial analytics.
 
-## How do I Build an R User Group?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.htm](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}
