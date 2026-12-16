@@ -10,7 +10,77 @@
 <atom:link href="https://r-consortium.org/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>AI and R package validation at R+AI 2026</title>
+  <dc:creator>Ileana Saenz, R Validation Hub Working Group</dc:creator>
+  <link>https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/uK28TJjhQHo?si=1hnGV1Mg_77GaxnA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>In R package validation, a lot of the work still comes down to expert judgment: reading maintenance history, weighing tests against how a package will be used, deciding what counts as enough evidence. The R Validation Hub’s risk-based framework gives that judgment a structure. It still takes time and expertise to apply well.</p>
+<p>AI tools are now good enough that people are already trying them on parts of this work, often informally. So at R+AI 2026, the R Validation Hub ran a one-hour workshop, <a href="https://rconsortium.github.io/RplusAI_website/workshops.html#where-does-ai-fit">Where Does AI Fit in R Package Risk-Based Assessment?</a>, to kick-start a community conversation on AI in package validation. We framed it around three questions: where can AI realistically help within the framework, what new risks does it introduce, and what would a minimal, practical pilot look like?</p>
+<p>In this post, I walk through the live polls, the whiteboard results and the themes that kept coming up.</p>
+<section id="who-was-in-the-room" class="level2">
+<h2 class="anchored" data-anchor-id="who-was-in-the-room">Who was in the room</h2>
+<p>About 20 people joined. Most were R developers, statisticians and pharmacometricians working in pharma, several of whom validate R packages as part of their day job. We also had people from academia, public sector data science and the R Consortium, which brought in perspectives from outside regulated work.</p>
+<p>The roles and backgrounds of the participants shapes what you’ll read below. It was a small, self-selected group, and people who sign up for an AI session are likely more open to AI than the wider validation community. Most were hands-on developers, so the board leans toward the reviewer’s view of the work. We had no one from regulatory affairs or QA. Treat these results as a starting point for discussion, not a community consensus.</p>
+<p>We opened with three live polls, then moved to a shared whiteboard: participants added ideas as sticky notes under each discussion question, then voted with dots on the ones that mattered most.</p>
+<section id="warming-up-with-live-polls" class="level3">
+<h3 class="anchored" data-anchor-id="warming-up-with-live-polls">Warming up with live polls</h3>
+<p>Before moving to the board, we ran three quick polls as an icebreaker. With a small, self-selected group, the results aren’t statistically representative, but they give a quick read on where people stood coming in.</p>
+<ol type="1">
+<li>Are you using AI in package assessment? Most people said not yet. A few are piloting it, a few already use it in production, and a small number said it isn’t allowed in their organization.</li>
+<li>How much would you trust an AI-drafted risk summary? Most said only as a first draft, and no one would trust it fully.</li>
+<li>What’s the biggest blocker to adopting AI for validation? Validating the AI itself, by a wide margin. Regulatory acceptance, team or company buy-in, and tooling and data access all got some votes.</li>
+</ol>
+<p>In short, people are curious about AI, but they want proof before they trust it. With that as a starting point, we moved to the whiteboard to dig into the three discussion questions.</p>
+</section>
+</section>
+<section id="where-ai-can-help" class="level2">
+<h2 class="anchored" data-anchor-id="where-ai-can-help">Where AI can help</h2>
+<p>The first question we asked the group was where AI could realistically help within the existing framework. Participants added their ideas to the board, then voted on the ones they thought mattered most.</p>
+<p>Code review was the clear favourite. It drew the most votes by a wide margin, followed by two closely related tasks: identifying concerning coding practices and spotting design pitfalls. Flagging changes across package versions also got strong support.</p>
+<p>What’s interesting is what got little attention. Reviewing maintenance signals at scale, lifecycle review and drafting remediation tests were all on the board, but few people voted for them.</p>
+<p>The pattern is consistent: people see AI as an assistant to the reviewer. It points at things worth a closer look, and a human decides what they mean. Nobody put forward AI as something that produces validation evidence on its own.</p>
+</section>
+<section id="new-risks-who-validates-the-validator" class="level2">
+<h2 class="anchored" data-anchor-id="new-risks-who-validates-the-validator">New risks: who validates the validator?</h2>
+<p>Next, we asked what new risks AI-assisted evaluation would introduce, and voted the same way.</p>
+<p>The two top-voted risks were really the same concern from two angles: if AI becomes part of the review, how do we validate that step, and where does human judgment have to stay in the loop? Close behind was uncertainty about how regulators and governments will treat AI use.</p>
+<p>Other notes on the board covered two themes. One was AI-generated code itself: how to treat packages or contributions written by agents, and how complex their tests need to be. The other was context. AI-assisted evaluation can miss the depth of context a human reviewer brings, and AI can produce documentation in volumes no one can realistically read.</p>
+<p>Trust and accountability came up more often than technical failure modes. The question wasn’t so much whether AI can find issues, but how anyone would know it found the right ones.</p>
+</section>
+<section id="what-a-minimal-pilot-could-look-like" class="level2">
+<h2 class="anchored" data-anchor-id="what-a-minimal-pilot-could-look-like">What a minimal pilot could look like</h2>
+<p>We ran short on time for the third question, but the ideas that came up fit together well.</p>
+<p>Start with one workstream. Given the first discussion, code review is the natural candidate. Then benchmark it: compare AI-assisted reviews side by side with human reviews of packages that are already validated. One comment put the success criterion simply: “We don’t see a difference in code validation from human-generated and agent-generated code. Review worked!”</p>
+<p>Two conditions came up before anything scales: functional tests that have to pass, and a clear framework for where humans lead and where they check. A pilot like this would also start to answer the risk questions above.</p>
+<p>Benchmarking matters beyond the pilot, too. Across the polls and the discussion we kept coming back to the same gap: there’s no agreed reference to measure AI against. A shared benchmark built on the evidence behind past human reviews could fill that gap.</p>
+</section>
+<section id="whats-next" class="level2">
+<h2 class="anchored" data-anchor-id="whats-next">What’s next</h2>
+<p>The biggest open question is the one no one could answer in the room: what evidence would regulatory agencies accept? Most participants were practitioners, and we didn’t have regulatory or QA voices with us. That’s the gap we most want to close.</p>
+<p>Most people in the room aren’t using AI in package assessment yet. That makes this a good time to agree on shared benchmarks and pilot designs, before each organization builds its own.</p>
+<p>The workshop notes are the starting point for a community whitepaper from the R Validation Hub. If you want to contribute, whether you work in validation, regulatory affairs developing R packages or AI tooling, join the conversation in the R Val Hub Slack channel #wg-r-validation-hub-repo: Email director[at]r-consortium.org to request an invite. You can also follow the Hub’s work at <a href="https://pharmar.org">pharmar.org</a>.</p>
+<p>Thanks to everyone who joined and added to the board, and to the R Consortium for hosting R+AI.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>working groups</category>
+  <category>r+ai 2026</category>
+  <category>ai</category>
+  <category>pharma</category>
+  <guid>https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/where-does-ai-fit.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
+</item>
 <item>
   <title>2026 in Review: Building the Future of R and Open Source through Human Connection &amp; Contribution</title>
   <dc:creator>Terry Christiani, executive director, R Consortium</dc:creator>
@@ -1256,75 +1326,6 @@ Grant: $4,200</p>
   <guid>https://r-consortium.org/posts/r-consortium-awards-first-round-of-2026-technical-grants/</guid>
   <pubDate>Tue, 14 Jul 2026 00:00:00 GMT</pubDate>
   <media:content url="https://r-consortium.org/posts/r-consortium-awards-first-round-of-2026-technical-grants/technical-grant-winners-announced-2026.png" medium="image" type="image/png" height="60" width="144"/>
-</item>
-<item>
-  <title>Searching the R Ecosystem by Function, Not Package Name</title>
-  <dc:creator>R Consortium</dc:creator>
-  <link>https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>With more than 20,000 packages available on CRAN, and thousands more hosted on GitHub and R-Universe, the R ecosystem offers extraordinary depth. But that richness creates a familiar challenge: how do you discover a package when you don’t already know its name?</p>
-<p>That question led Kylie Ainslie to build <a href="https://rwarehouse.netlify.app/">The Warehouse</a>, a new AI-assisted package discovery site that lets users search for R packages by describing the task they want to accomplish instead of remembering package names or specific keywords.</p>
-<p><img src="https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/screenshot-warehouse-front-page.png" class="img-fluid" alt="The Warehouse homepage with search bar asking What do you want to do?"></p>
-<p>Kylie is Modelling for Policy Lead in the Department of Infectious Diseases at the University of Melbourne, based at the Peter Doherty Institute for Infection and Immunity, and an Honorary Assistant Professor at the University of Hong Kong School of Public Health. Alongside her research in infectious disease modelling and vaccine effectiveness, she develops R packages and open source software that support reproducible research.</p>
-<p><img src="https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/kylie-ainslie-headshot.png" class="img-fluid" style="width:50.0%" alt="Kylie Ainslie, Modelling for Policy Lead at the University of Melbourne"></p>
-<p>The idea for The Warehouse came from a problem she encountered herself. Like many R users, Kylie assumed someone had probably already written an R package that solved her problem better than she could. The difficulty lay in finding a package she didn’t know existed. “I was of the opinion that someone else has probably made an R package that’s far better than I could do myself,” she explained. “But if I don’t know it exists, how do I find it?”</p>
-<p>She began asking colleagues how they discovered new packages. The answers varied widely: reading research papers, recommendations from coworkers, social media, newsletters, or simply hearing about packages through the community. What she didn’t find was a consistent way to discover packages based on functionality.</p>
-<p>Existing resources such as CRAN and R-Universe already provide excellent information about packages, categories, and repositories. However, Kylie found they generally assume users already know a package name or can search using specific keywords found in package titles or descriptions.</p>
-<p>Her solution was straightforward.</p>
-<p>“Wouldn’t it be nice if you could search for R packages by what they do rather than what they’re called?”</p>
-<p>That idea became The Warehouse.</p>
-<section id="searching-by-function" class="level2">
-<h2 class="anchored" data-anchor-id="searching-by-function">Searching by function</h2>
-<p>Rather than asking users to search for package names, The Warehouse begins with a description of the task they want to perform.</p>
-<p>Someone might search for “interactive plotting,” for example, without knowing whether the solution involves ggplot2, plotly, leaflet, or another package entirely.</p>
-<p>Behind the scenes, the system expands search terms into related concepts before comparing them against descriptions collected from more than 20,000 packages.</p>
-<p>In some cases, Kylie has also manually mapped concepts to well-known package functionality so relevant packages can still be found even when the exact keywords don’t appear in package descriptions.</p>
-<p>The Warehouse also extends beyond CRAN. By incorporating packages from GitHub, Bioconductor, and other sources, it can surface useful packages that may never appear in the official CRAN repository but are actively maintained and widely used within particular research communities.</p>
-<p><img src="https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/diagram-warehouse-how-it-works.png" class="img-fluid" alt="Diagram of The Warehouse architecture from data sources through weekly pipeline and Quarto website to the data scientist"></p>
-</section>
-<section id="how-ai-helps-power-the-search" class="level2">
-<h2 class="anchored" data-anchor-id="how-ai-helps-power-the-search">How AI helps power the search</h2>
-<p>Large language models also play an important role.</p>
-<p>When a user submits a search, Claude assists in two ways: suggests packages likely to match the request and generates expanded search terms and related terminology from the user’s request. These expanded search terms are then compared against the package database. A search for “interactive plotting,” for example, can be broadened into related concepts and alternative terminology, making it more likely to identify relevant packages.</p>
-<p>Because broader searches can easily return hundreds of possible matches, the results are then ranked using established information retrieval techniques, including the BM25 ranking algorithm, to identify the packages that best match the user’s intent.</p>
-<p>Search isn’t the only place in which The Warehouse incorporates AI. The Warehouse also includes a chatbot, powered by Claude, that helps users compare the packages surfaced by their search and decide which is most appropriate for their project. It can even provide code snippets to get users started.</p>
-<p>The goal is a search experience focused on functionality rather than exact wording.</p>
-<p><img src="https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/diagram-warehouse-search-strategy.png" class="img-fluid" alt="Diagram of The Warehouse search strategy from user query through Claude, BM25 search, merge, and rendered results"></p>
-</section>
-<section id="community-reviews-and-package-submissions" class="level2">
-<h2 class="anchored" data-anchor-id="community-reviews-and-package-submissions">Community reviews and package submissions</h2>
-<p>Search is only one part of the project.</p>
-<p>The Warehouse also allows users to submit missing packages and write community reviews.</p>
-<p>The idea came from a colleague who suggested users should be able to share their experiences with the packages they use.</p>
-<p>“When you want to go to a restaurant, you look at Google Reviews,” Kylie said. “Wouldn’t it be nice if you could do that for packages?”</p>
-<p>Many R packages solve similar problems. Reviews can help users decide which package best fits a particular workflow while also giving developers useful feedback about usability, documentation, or missing features.</p>
-<p>Package submissions serve a similarly practical purpose. Although The Warehouse gathers information from multiple sources, there will inevitably be packages that are missed. Users can submit those packages, allowing the directory to become more complete over time.</p>
-</section>
-<section id="complementing-the-existing-ecosystem" class="level2">
-<h2 class="anchored" data-anchor-id="complementing-the-existing-ecosystem">Complementing the existing ecosystem</h2>
-<p>Kylie emphasizes that The Warehouse is not intended to replace CRAN, R-Universe, or other established resources.</p>
-<p>Instead, she views it as an additional capability that fills a gap.</p>
-<p>CRAN provides curated repositories. R-Universe aggregates extensive package information across CRAN, Bioconductor, and GitHub, and The Warehouse builds on R-Universe’s aggregated information. What The Warehouse adds is the discovery layer, helping users find packages based on what they are trying to accomplish rather than what they already know.</p>
-</section>
-<section id="help-shape-the-warehouse" class="level2">
-<h2 class="anchored" data-anchor-id="help-shape-the-warehouse">Help shape The Warehouse</h2>
-<p>Kylie describes the current version of The Warehouse as a prototype. Future development will depend on learning how people use it and what improvements the community would like to see. She can also envision expanding the platform beyond R to support package discovery across multiple programming languages.</p>
-<p>If you’re an R user, we encourage you to visit <a href="https://rwarehouse.netlify.app/">https://rwarehouse.netlify.app/</a>, try searching for problems you’re currently solving, and let Kylie know what works, what doesn’t, and what you’d like to see next on <a href="https://github.com/kylieainslie/warehouse/discussions">The Warehouse Discussion page</a>. Whether you discover a package you hadn’t seen before, notice a search result that’s missing, or have ideas for new features, your feedback will help shape future development. You can also learn more about Kylie and her other open source projects at <a href="https://kylieainslie.github.io/">https://kylieainslie.github.io/</a>.</p>
-
-
-</section>
-
- ]]></description>
-  <category>ai</category>
-  <category>software development</category>
-  <guid>https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/</guid>
-  <pubDate>Wed, 08 Jul 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://r-consortium.org/posts/the-warehouse-searching-r-packages-by-function/thumbnail-warehouse.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 </channel>
 </rss>
