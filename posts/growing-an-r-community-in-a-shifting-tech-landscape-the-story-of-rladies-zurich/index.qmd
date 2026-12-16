@@ -73,8 +73,4 @@ So, we’re considering how to sustain the community as people shift and change.
 
 This situation may not be the most exciting news, but it’s an essential reality that every chapter faces: transitions and changes. Currently, we aren't conducting online events. Otherwise, I would suggest that people follow us online. If you're visiting Zurich and would like to connect, please don't hesitate to reach out. It's very easy to get in touch, and there's a welcoming community here. Although R remains significant, it's essential to acknowledge that many other programming languages also play a crucial role in keeping this community alive.
 
-## How do I Build an R User Group?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 82,000 members in close to 100 user groups in 41 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.htm](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

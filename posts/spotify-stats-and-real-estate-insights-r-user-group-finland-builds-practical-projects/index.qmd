@@ -47,8 +47,4 @@ Recently—or, to be more precise, last year—I worked on a side project while 
 
 We have posted the project on GitHub, making it available for anyone to review. It was especially noteworthy because one attendee, Antti, took the project a step further by expanding it into a web application. He added functionality that allows you to type in something like "sad, melancholic metal," which suggests a fitting band or song. He got creative; we even got permission to share the app link. It was one of my favorite projects to see grow beyond the workshop! [{spotifyr} on CRAN](https://cran.r-project.org/web/packages/spotifyr/index.html) and [on GitHub](https://github.com/charlie86/spotifyr)
 
-## How do I Build an R User Group?
-
-R Consortium's R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[https://r-consortium.org/all-projects/rugsprogram.htm](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

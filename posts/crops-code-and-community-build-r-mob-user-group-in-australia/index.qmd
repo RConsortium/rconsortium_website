@@ -54,8 +54,4 @@ I am currently developing an innovative project called "Digital Divide in Agricu
 
 The project's objectives include helping students recognize R as a practical tool for addressing real-world agricultural data-literacy challenges, rather than viewing it as merely an abstract technical skill. The most rewarding aspect of this effort has been witnessing the shift in students' perspectives when they see R generate insights from agricultural data, whether it’s from family farm records or experimental plots. This immediate relevance significantly enhances both their engagement and academic performance.
 
-## How do I Build an R User Group?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 82,000 members in almost 100 user groups in 41 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-<https://r-consortium.org/all-projects/rugsprogram.html>
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

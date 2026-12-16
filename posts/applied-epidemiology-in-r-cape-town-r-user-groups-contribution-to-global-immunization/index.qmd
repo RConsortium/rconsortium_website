@@ -77,8 +77,4 @@ In the DTP project, much of the code was custom. We used the [deSolve](https://c
 
 In terms of packages, there’s the entire tidyverse, along with Shiny and Shiny Dashboard. If we were to redo this project, we would definitely incorporate the [bslib](https://rstudio.github.io/bslib) package as well. Additionally, we used ShinyJS for client-side interactions, which is part of the usual Shiny package toolkit.
 
-## How do I Build an R User Group?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 82,000 members in almost 100 user groups in 41 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

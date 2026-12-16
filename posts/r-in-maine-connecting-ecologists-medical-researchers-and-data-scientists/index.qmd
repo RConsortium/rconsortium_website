@@ -73,8 +73,4 @@ I am working on real-world evidence studies focusing on inverse propensity score
 
 There is still considerable debate about whether techniques like inverse propensity score weighting offer more value than traditional multivariable regression. This remains an area of active discussion, and I am continuously working to deepen my understanding of the limitations of weighting. While propensity score methods help address confounding and improve balance in observational studies, their advantages over regression approaches depend on the specific context and assumptions of the analysis. My next step is to ensure that I am not overlooking any crucial aspects or limitations of these methodologies, especially considering their popularity based on my current understanding.
 
-##  How do I Build an R User Group? 
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 76,000 members in over 90 user groups in 39 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[https://r-consortium.org/all-projects/rugsprogram.htm](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

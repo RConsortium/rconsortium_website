@@ -89,14 +89,6 @@ I’m currently working on another project that is still in its early stages. Th
 
 **What trends do you currently see in R language and your industry? Any trends you see developing in the near future?**
 
-I have observed that people find Quarto and GIS techniques interesting. The community is gaining increasing interest in these areas, and I foresee the increasing use of R in GIS applications. 
+I have observed that people find Quarto and GIS techniques interesting. The community is gaining increasing interest in these areas, and I foresee the increasing use of R in GIS applications.
 
-
-## **How do I Join?**
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](https://www.r-consortium.org/all-projects/r-user-group-support-program)
-
-
-
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

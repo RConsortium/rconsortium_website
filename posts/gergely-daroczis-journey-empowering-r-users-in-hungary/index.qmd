@@ -109,10 +109,4 @@ I’m excited that COVID restrictions are easing up and meetups are returning to
 
 Currently, I’m focusing on the ETL pipeline of the [Spare Cores](https://sparecores.com/) project, collecting information on cloud compute resources, which will soon have the R bindings as well. In the past, I’ve been working on R packages related to reporting (e.g. “[pander](https://cran.r-project.org/web/packages/pander/index.html)”) and using R in production (e.g. “[logger](https://cran.r-project.org/web/packages/logger/index.html),” “[dbr](https://github.com/daroczig/dbr)” or “boto3”). Recently, I enjoyed integrating APIs and frameworks from other programming languages, such as Python (kudos to the [reticulate](https://rstudio.github.io/reticulate/) team!), in R.
 
-
-## **How do I Join?**
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](https://www.r-consortium.org/all-projects/r-user-group-support-program)
-
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

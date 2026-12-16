@@ -56,8 +56,4 @@ Since I started using R in 2002, I’ve seen a world of difference. I made my fi
 
 In our work at [ixpantia](https://www.ixpantia.com/en/), we still undertake projects using R. We have clients who are focused on R, and we often begin with it. As our projects scale, we sometimes shift towards implementing more [Rust](https://rust-lang.org/) in our toolchain instead of C, as Rust is very fast and shares some similarities with R. This connection makes it easier to transition between the two languages. My knowledge and experience with R have greatly prepared me to work with Rust, and I find that the two languages' flow complements each other very well, making them a powerful combination.
 
-## How do I Join?
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 82,000 members in almost 100 user groups in 41 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[https://r-consortium.org/all-projects/rugsprogram.html](https://r-consortium.org/all-projects/rugsprogram.html)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

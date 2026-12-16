@@ -55,9 +55,4 @@ Currently, I am working on two projects. The first project involves cricket anal
 
 The second project revolves around converting the functions and features of [AstroPy](https://www.astropy.org/), an open source software package for astronomy and astrophysics, into R. Our goal is to enhance its popularity among researchers and scientists in the astronomy, astrophysics, and cosmology domains. I am collaborating with another individual from a physics background on this open source project, and we plan to publish it on GitHub soon for public access.
 
-
-## **How do I Join?**
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](../../all-projects/rugsprogram.qmd)
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

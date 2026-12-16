@@ -74,10 +74,4 @@ One of our co-organizers, John Blischak, has created a slick [website](https://c
 
 Recently, we have also created a Discord server, a platform similar to Slack. This was suggested by one of our members, [Ken Wong](https://www.linkedin.com/in/ken-koon-wong-1438a91b5/), and it has been a great addition to our community. We have been growing the server organically since October of last year by marketing it to attendees who visit our events, particularly on the Saturday morning meetups. This has opened up an additional space for us to collaborate and share content asynchronously. Ken has done an excellent job of organizing the server and has added some automated processes that post from R blogs, journal articles, and tweets from high-profile R users. Overall, we are pleased with our progress and look forward to continuing to improve our initiatives.
 
-
-# **How do I Join?**
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](https://www.r-consortium.org/all-projects/r-user-group-support-program)
-
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}

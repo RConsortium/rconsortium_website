@@ -81,10 +81,4 @@ As I mentioned before, my most recent project involved using the R programming l
 
 In this project, we utilized a range of techniques. R Markdown was the most frequently used tool for generating reports in both HTML and PDF formats. Apart from the [tidyverse](https://www.tidyverse.org/) package, we also employed a variety of packages for analyzing PDF data (such as [pdftools](https://cran.r-project.org/web/packages/pdftools/index.html)), data analysis (including [lme4](https://cran.r-project.org/web/packages/lme4/index.html) and [sampling](https://cran.r-project.org/web/packages/sampling/index.html)), and data tabulation (such as [reactable](https://cran.r-project.org/web/packages/reactable/index.html), [DT](https://cran.r-project.org/web/packages/DT/index.html), and [qwraps2](https://cran.r-project.org/web/packages/qwraps2/index.html)). We utilized GitHub solely to host the codes for the published article.
 
-
-# **How do I Join?**
-
-R Consortium’s R User Group and Small Conference Support Program (RUGS) provides grants to help R groups organize, share information, and support each other worldwide. We have given grants over the past four years, encompassing over 68,000 members in 33 countries. We would like to include you! Cash grants and meetup.com accounts are awarded based on the intended use of the funds and the amount of money available to distribute.
-
-[Learn more](https://www.r-consortium.org/all-projects/r-user-group-support-program)
-
+{{< include ../../_includes/rugs-ocg-footer.qmd >}}
